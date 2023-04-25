@@ -45,12 +45,17 @@ D. Teams:
 
 <img src="https://user-images.githubusercontent.com/37034734/234431000-f6026179-8e13-4bae-8d6e-922310fc5f43.jpg" width="200">
 
-            Junior at CSU East Bay studying Computer Science.
-            United States Marine Corps veteran.
+            Currently a junior at CSU East Bay studying Computer Science.
+            Veteran of the United States Marine Corps, where he served 5 years as a Tactical Air Defense Controller,
+            Base Maintenance and Military Police. Achieved the rank of E-5, Sergeant, being tasked with mentoring and
+            leading Marines ranked E-4 and below within his unit(s).
+            Worked as a Learning Ambassador and Warehouse Associate for Amazon, where a large part of his job was to
+            liaise between executives and entry-level workers to facilitate smooth communications and achieve quality
+            work-flow.
 
 George Ermakov
 
-<img src="https://user-images.githubusercontent.com/37034734/234378004-c1e2f5b1-20f0-47f9-bfb9-529c464b5c77.jpg" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/37034734/234378004-c1e2f5b1-20f0-47f9-bfb9-529c464b5c77.jpg" width="200">
 
             Senior at CSU East Bay studying computer science engineering.
             Currently work at Lucid Motors as Advanced Manufacturing Engineer
