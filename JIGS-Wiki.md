@@ -42,7 +42,7 @@ C. External opportunities that exist:
 D. Teams:
 
       Stuart Granville
-      	      Junior at CSU East Bay studying Computer Science.
+              Junior at CSU East Bay studying Computer Science.
 	      United States Marine Corps veteran.
 	
       George Ermakov
