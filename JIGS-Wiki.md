@@ -46,6 +46,7 @@ D. Teams:
             United States Marine Corps veteran.
 	
       George Ermakov
+![image0](https://user-images.githubusercontent.com/37034734/234377026-97e4e5a1-c7be-4668-ad39-0e7cd04c6d7a.jpg)
             Senior at CSU East Bay studying computer science engineering.
             Currently work at Lucid Motors as Advanced Manufacturing Engineer
             with four years experience in the field. 
