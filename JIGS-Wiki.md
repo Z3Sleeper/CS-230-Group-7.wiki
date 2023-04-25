@@ -173,7 +173,7 @@ In order to develop a strong brand:
 In order to increase availability and sales:
 
 	We need to learn about which retailers our customers are buying from, both online and in-person, and have special
-	deals with said retailers which provides extra and unique items
+	deals with said retailers which provides extra and unique items.
 	Team up with other franchises, such as video games or television shows, to create special branded versions of our products
 	and put them through one of our partnered retailers. Provide services or subscriptions to services related to our smart
 	glasses, like a free year of Spotify or Twitter Blue. Find out which countries purchase our products from overseas and
