@@ -43,7 +43,7 @@ D. Teams:
 
       Stuart Granville
 
-<img src="https://user-images.githubusercontent.com/37034734/234431000-f6026179-8e13-4bae-8d6e-922310fc5f43.jpg" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/37034734/234431000-f6026179-8e13-4bae-8d6e-922310fc5f43.jpg" width="200">
 
             Junior at CSU East Bay studying Computer Science.
             United States Marine Corps veteran.
