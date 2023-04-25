@@ -43,7 +43,7 @@ D. Teams:
 
       Stuart Granville
 
-<img src="https://user-images.githubusercontent.com/37034734/234432783-11fd4347-c897-41a8-8e43-9fa3e4b5cfb8.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/37034734/234431000-f6026179-8e13-4bae-8d6e-922310fc5f43.jpg" width="200">
 
             Currently a junior at CSU East Bay studying Computer Science.
             Veteran of the United States Marine Corps, where he served 5 years as a Tactical Air Defense Controller,
@@ -55,7 +55,7 @@ D. Teams:
 
 George Ermakov
 
-<img src="https://user-images.githubusercontent.com/37034734/234378004-c1e2f5b1-20f0-47f9-bfb9-529c464b5c77.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/37034734/234432783-11fd4347-c897-41a8-8e43-9fa3e4b5cfb8.jpg" width="200">
 
             Senior at CSU East Bay studying computer science engineering.
             Currently work at Lucid Motors as Advanced Manufacturing Engineer
