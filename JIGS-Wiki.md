@@ -66,6 +66,9 @@ George Ermakov
             Has experience programming video games and knows Photoshop.
 	
       Ishwdeep Singh
+
+<img src="https://user-images.githubusercontent.com/37034734/234444153-cd950689-bb8c-4a90-9ba1-35850035844c.jpg" width="200">
+
             Junior at CSU East Bay majoring in Computer Science.
 
 E. Strategy for the next 3-5 years will be:
