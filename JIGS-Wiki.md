@@ -159,7 +159,7 @@ Board
 
 1. Brad Smith:
 
-  President of Microsoft, who has spoken out about ethical concerns related to facial recognition technology and AI.
+  President of Microsoft, who has spoken out about ethical concerns related to facial recognition technology and AI. As president of one of the world’s leading tech companies, Brad Smith has seen the forefront and future of what tech has to offer as well as the ethical issues that come with it. By being the leader of a large tech company he is able to offer interesting insights on emerging technologies and industries.
 
 2. Tim Cook
 
