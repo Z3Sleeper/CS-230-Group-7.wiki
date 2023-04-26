@@ -33,11 +33,12 @@ B. Long Term Vision Statement:
 
 C. External opportunities that exist:
 
-      Marketing with Apple, the device can connect to your phone like an Apple Watch or AirPods and have a very
-      simple user interface. Funding from personal owners, investors, and partners like Apple. We can have branded
-      frames and have actual prescription lenses (i.e. Gucci, Armani, or any designer brands) This will sell very
-      well in any deaf community or any place that has a language barrier. We can promote other Apple products.
-      Buy a new iPhone and get the glasses off for 15%. We can also have famous people wear these glasses.
+      - Connectivity between personal devices & JIGS glass has never been simpler 
+      - Funding is provided by private investors.
+      - Branded frames with actual prescription lenses from designer brands: Gucci & Armani.
+      - The product is targeted towards deaf community & countries with a language barrier.
+      - Bundling purchase of Jigs Glass with smartphone will greatly improve cost savings at your local retailer.  
+      - Met Gala 2028 will be a marketing opportunity.
 
 D. Teams:
 
