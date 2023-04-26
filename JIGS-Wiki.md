@@ -63,6 +63,8 @@ George Ermakov
 	
 John Parker Wilson
 
+<img src="https://user-images.githubusercontent.com/37034734/234444480-563296d2-4f25-48df-8013-88c4c484e366.jpg" width="200">
+
             Senior at CSU East Bay majoring in Computer Science.
             Has experience programming video games and knows Photoshop.
 	
