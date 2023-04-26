@@ -67,7 +67,7 @@ George Ermakov
 	
       Ishwdeep Singh
 
-<img src="https://user-images.githubusercontent.com/37034734/234444153-cd950689-bb8c-4a90-9ba1-35850035844c.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/37034734/234444300-b0c1d0cd-e33b-47c0-9561-681849007edf.jpg" width="200">
 
             Junior at CSU East Bay majoring in Computer Science.
 
