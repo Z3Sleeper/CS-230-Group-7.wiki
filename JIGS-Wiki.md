@@ -163,11 +163,11 @@ Board
 
 2. Tim Cook
 
-  CEO of Apple, known for his advocacy of privacy and human rights.
+  CEO of Apple. Apple products are one of the most sought after devices in the globe and with billions of users pouring their own data through their various devices the Apple company and Tim Cook have a deep understanding when it comes to handling data. He is also an advocate for human rights, making him an excellent candidate for our ethics board.
 
 3. Sheryl Sandberg: 
 
-  COO of Facebook, who has been involved in discussions about the ethical implications of social media.
+  COO of Facebook, who has been involved in discussions about the ethical implications of social media. Facebook is used by a large portion of the world’s population and the company itself has had its hand in many various industries and fields, such as virtual reality technology. By having the know-how of handling a widely popular social media service, as well as its integration into a wide range of devices, offers good insight into handling user privacy.
 
 **Item 4 : Experimentation & Priorities**
 
