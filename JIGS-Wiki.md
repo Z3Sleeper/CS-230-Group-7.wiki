@@ -41,7 +41,7 @@ C. External opportunities that exist:
 
 D. Teams:
 
-      Stuart Granville
+Stuart Granville
 
 <img src="https://user-images.githubusercontent.com/37034734/234431000-f6026179-8e13-4bae-8d6e-922310fc5f43.jpg" width="200">
 
@@ -61,11 +61,12 @@ George Ermakov
             Currently work at Lucid Motors as Advanced Manufacturing Engineer
             with four years experience in the field. 
 	
-      John Parker Wilson
+John Parker Wilson
+
             Senior at CSU East Bay majoring in Computer Science.
             Has experience programming video games and knows Photoshop.
 	
-      Ishwdeep Singh
+Ishwdeep Singh
 
 <img src="https://user-images.githubusercontent.com/37034734/234444300-b0c1d0cd-e33b-47c0-9561-681849007edf.jpg" width="200">
 
