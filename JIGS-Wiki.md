@@ -72,18 +72,18 @@ E. Strategy for the next 3-5 years will be:
 
       Continuously innovate
             Try to create prototypes and products that fix the problems that plague the industry.
-            Explore different ways our products can benefit other people or fix other problems
-            Analyze our competition and identify what sets our product apart, and shore up our strengths and weaknesses
+            Explore different ways our products can benefit other people or fix other problems.
+            Analyze our competition and identify what sets our product apart, and shore up our strengths and weaknesses.
 	
       Develop a strong brand
-            Determine what demographics make up our consumers
-            Set-up a system for Youtubers and other influencers to incorporate our advertising into their content
-            Have our slogan or brand image used as a viral trending meme on TikTok, Youtube, or Twitter
+            Determine what demographics make up our consumers.
+            Set-up a system for Youtubers and other influencers to incorporate our advertising into their content.
+            Have our slogan or brand image used as a viral trending meme on TikTok, Youtube, or Twitter.
 	
       Ensure availability and increase sales
             Develop strategic partnerships with retailers and distributors to ensure our product is available where our target customers shop.
             Make sure to have exclusive deals with retailers.
-            Expand into different markets
+            Expand into different markets.
 
 F. Slogan: “It’s JIGS’in time! And then he JIGS’d all over them”
 
