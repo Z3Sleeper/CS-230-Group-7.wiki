@@ -73,6 +73,8 @@ Ishwdeep Singh
 <img src="https://user-images.githubusercontent.com/37034734/234444300-b0c1d0cd-e33b-47c0-9561-681849007edf.jpg" width="200">
 
             Junior at CSU East Bay majoring in Computer Science.
+            Currently a part time manager at Low Price Auto Glass in Oakland.
+            Also have 4+ years of sales experience at Low Price Auto Glass.
 
 E. Strategy for the next 3-5 years will be:
 
@@ -91,7 +93,7 @@ E. Strategy for the next 3-5 years will be:
             Make sure to have exclusive deals with retailers.
             Expand into different markets.
 
-F. Slogan: “It’s JIGS’in time! And then he JIGS’d all over them”
+F. Slogan: “The world is a puzzle, let's help piece it together.”
 
 **Item 2 : Cultural Policy**
 
