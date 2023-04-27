@@ -207,5 +207,9 @@ In order to increase availability and sales:
 
 B. Priorities:
 
-	Right now, our priorities lie in innovation so that way we may create a viable product that can stand on its own against others
-	and help establish ourselves in the market. We can use it as an opportunity to conduct research and experiment in AR technology.
+	Conduct market research.
+	Secure funding for our project.
+	Develop a production plan.
+	Establish a legal entity.
+	Create a viable product that lets us stand out in the market.
+	Conduct research and experiment in AR technology.
