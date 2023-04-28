@@ -213,3 +213,6 @@ B. Priorities:
 	Establish a legal entity.
 	Create a viable product that lets us stand out in the market.
 	Conduct research and experiment in AR technology.
+
+**Item 5 : YouTube Presentation**
+
