@@ -214,4 +214,4 @@ B. Priorities:
 	Create a viable product that lets us stand out in the market.
 	Conduct research and experiment in AR technology.
 
-**[Item 5 : Youtube Presentation](https://www.youtube.com/watch?v=2GyBWl2_nYw&ab_channel=Z3Sleeper)**
+[Item 5 : Youtube Presentation](https://www.youtube.com/watch?v=2GyBWl2_nYw&ab_channel=Z3Sleeper)
