@@ -96,7 +96,7 @@ E. Strategy for the next 3-5 years will be:
             Make sure to have exclusive deals with retailers.
             Expand into different markets.
 
-F. Slogan: “The world is a puzzle, let's help piece it together.”
+F. Slogan: “The world is a puzzle, let's piece it together.”
 
 **Item 2 : Cultural Policy**
 
