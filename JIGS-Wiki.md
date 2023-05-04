@@ -164,7 +164,7 @@ Board
 
   President of Microsoft, who has spoken out about ethical concerns related to facial recognition technology and AI. As president of one of the world’s leading tech companies, Brad Smith has seen the forefront and future of what tech has to offer as well as the ethical issues that come with it. By being the leader of a large tech company he is able to offer interesting insights on emerging technologies and industries.
 
-2. Tim Cook
+2. Tim Cook:
 
   CEO of Apple. Apple products are one of the most sought after devices in the globe and with billions of users pouring their own data through their various devices the Apple company and Tim Cook have a deep understanding when it comes to handling data. He is also an advocate for human rights, making him an excellent candidate for our ethics board.
 
