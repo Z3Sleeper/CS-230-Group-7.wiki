@@ -7,7 +7,8 @@ B. Long Term Vision Statement:
    1. What are our goals?
 
       The goal of our project is to create glasses with a display interface that can pick up and decipher others'
-      voices nearby and translate them into a readable language of the user's choice on the glasses' display.
+      voices nearby and translate them into a readable language of the user's choice on the glasses' display. The
+      name of this project is: JIGS Glass.
       
    2. Where did our idea come from?
 
