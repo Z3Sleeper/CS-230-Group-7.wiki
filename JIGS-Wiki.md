@@ -45,7 +45,7 @@ C. External opportunities that exist:
 
 D. Teams:
 
-Stuart Granville
+Stuart Granville - CEO
 
 <img src="https://user-images.githubusercontent.com/37034734/234431000-f6026179-8e13-4bae-8d6e-922310fc5f43.jpg" width="200">
 
@@ -57,7 +57,7 @@ Stuart Granville
             liaise between executives and entry-level workers to facilitate smooth communications and achieve quality
             work-flow.
 
-George Ermakov
+George Ermakov - CMO
 
 <img src="https://user-images.githubusercontent.com/37034734/234432783-11fd4347-c897-41a8-8e43-9fa3e4b5cfb8.jpg" width="200">
 
@@ -65,7 +65,7 @@ George Ermakov
             Currently work at Lucid Motors as Advanced Manufacturing Engineer
             with four years experience in the field. 
 	
-John Parker Wilson
+John Parker Wilson - CTO
 
 <img src="https://user-images.githubusercontent.com/37034734/234444480-563296d2-4f25-48df-8013-88c4c484e366.jpg" width="200">
 
@@ -74,7 +74,7 @@ John Parker Wilson
             5+ years experience in programming video games as well as modified content for video games
             Knows Tae-Kwon-do
 	
-Ishwdeep Singh
+Ishwdeep Singh - CFO
 
 <img src="https://user-images.githubusercontent.com/37034734/234444300-b0c1d0cd-e33b-47c0-9561-681849007edf.jpg" width="200">
 
